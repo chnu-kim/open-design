@@ -1,0 +1,215 @@
+{
+  "candidateId": "aa2fdc6a-79ea-4152-9378-c1be880582cc",
+  "projectId": "ds-ui-ux-design-system-image-design-system",
+  "runId": "a88322c2-603c-49ab-9abd-60e046fbce4b",
+  "conversationId": "76324aaa-f8fc-4e71-8181-ff93421fe640",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md, plugin-source/ui-ux-design-system-image-design-system-mqwvilvi/references/source-4-source-context.md, plugin-source/ui-ux-design-system-image-design-system-mqwvilvi/references/source-3-README.md, plugin-source/ui-ux-design-system-image-design-system-mqwvilvi/references/source-2-SKILL.md, plugin-source/ui-ux-design-system-image-design-system-mqwvilvi/references/source-1-README.md, plugin-source/ui-ux-design-system-image-design-system-mqwvilvi/SKILL.md, plugin-source/ui-ux-design-system-image-design-system-mqwviiyf/references/source-4-source-context.md, plugin-source/ui-ux-design-system-image-design-system-mqwviiyf/references/source-3-README.md, plugin-source/ui-ux-design-system-image-design-system-mqwviiyf/references/source-2-SKILL.md, plugin-source/ui-ux-design-system-image-design-system-mqwviiyf/references/source-1-README.md, plugin-source/ui-ux-design-system-image-design-system-mqwviiyf/SKILL.md, plugin-source/ui-ux-design-system-image-design-system-mqwvfu0o/references/source-4-source-context.md, plugin-source/ui-ux-design-system-image-design-system-mqwvfu0o/references/source-3-README.md, plugin-source/ui-ux-design-system-image-design-system-mqwvfu0o/references/source-2-SKILL.md, plugin-source/ui-ux-design-system-image-design-system-mqwvfu0o/references/source-1-README.md, plugin-source/ui-ux-design-system-image-design-system-mqwvfu0o/SKILL.md, plugin-source/ui-ux-design-system-image-design-system-mqwvedqc/references/source-4-source-context.md, plugin-source/ui-ux-design-system-image-design-system-mqwvedqc/references/source-3-README.md, plugin-source/ui-ux-design-system-image-design-system-mqwvedqc/references/source-2-SKILL.md, plugin-source/ui-ux-design-system-image-design-system-mqwvedqc/references/source-1-README.md, plugin-source/ui-ux-design-system-image-design-system-mqwvedqc/SKILL.md, plugin-source/ui-ux-design-system-image-design-system-mqwveac7/references/source-4-source-context.md, plugin-source/ui-ux-design-system-image-design-system-mqwveac7/references/source-3-README.md, plugin-source/ui-ux-design-system-image-design-system-mqwveac7/references/source-2-SKILL.md, plugin-source/ui-ux-design-system-image-design-system-mqwveac7/references/source-1-README.md, plugin-source/ui-ux-design-system-image-design-system-mqwveac7/SKILL.md after a successful run.",
+    "detectedAt": 1782596155933
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 7625,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 4926,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 4451,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 9086,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwvilvi/references/source-4-source-context.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwvilvi/references/source-4-source-context.md",
+      "size": 9086,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwvilvi/references/source-3-README.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwvilvi/references/source-3-README.md",
+      "size": 4451,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwvilvi/references/source-2-SKILL.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwvilvi/references/source-2-SKILL.md",
+      "size": 4926,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwvilvi/references/source-1-README.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwvilvi/references/source-1-README.md",
+      "size": 7625,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwvilvi/SKILL.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwvilvi/SKILL.md",
+      "size": 7720,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwviiyf/references/source-4-source-context.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwviiyf/references/source-4-source-context.md",
+      "size": 9086,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwviiyf/references/source-3-README.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwviiyf/references/source-3-README.md",
+      "size": 4451,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwviiyf/references/source-2-SKILL.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwviiyf/references/source-2-SKILL.md",
+      "size": 4926,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwviiyf/references/source-1-README.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwviiyf/references/source-1-README.md",
+      "size": 7625,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwviiyf/SKILL.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwviiyf/SKILL.md",
+      "size": 7720,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwvfu0o/references/source-4-source-context.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwvfu0o/references/source-4-source-context.md",
+      "size": 9086,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwvfu0o/references/source-3-README.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwvfu0o/references/source-3-README.md",
+      "size": 4451,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwvfu0o/references/source-2-SKILL.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwvfu0o/references/source-2-SKILL.md",
+      "size": 4926,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwvfu0o/references/source-1-README.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwvfu0o/references/source-1-README.md",
+      "size": 7625,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwvfu0o/SKILL.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwvfu0o/SKILL.md",
+      "size": 7720,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwvedqc/references/source-4-source-context.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwvedqc/references/source-4-source-context.md",
+      "size": 9086,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwvedqc/references/source-3-README.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwvedqc/references/source-3-README.md",
+      "size": 4451,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwvedqc/references/source-2-SKILL.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwvedqc/references/source-2-SKILL.md",
+      "size": 4926,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwvedqc/references/source-1-README.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwvedqc/references/source-1-README.md",
+      "size": 7625,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwvedqc/SKILL.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwvedqc/SKILL.md",
+      "size": 7720,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwveac7/references/source-4-source-context.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwveac7/references/source-4-source-context.md",
+      "size": 9086,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwveac7/references/source-3-README.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwveac7/references/source-3-README.md",
+      "size": 4451,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwveac7/references/source-2-SKILL.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwveac7/references/source-2-SKILL.md",
+      "size": 4926,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwveac7/references/source-1-README.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwveac7/references/source-1-README.md",
+      "size": 7625,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/ui-ux-design-system-image-design-system-mqwveac7/SKILL.md",
+      "label": "plugin-source/ui-ux-design-system-image-design-system-mqwveac7/SKILL.md",
+      "size": 7720,
+      "copied": true
+    }
+  ]
+}

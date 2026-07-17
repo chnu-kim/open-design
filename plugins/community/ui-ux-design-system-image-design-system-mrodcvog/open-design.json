@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "ui-ux-design-system-image-design-system-mrodcvog",
+  "title": "UI/UX design system image Design System",
+  "version": "0.1.0",
+  "description": "> **챠이로 쿠냐 (Chyaro Kunya)** · VTuber 데뷔/팬 사이트 > 스크랩북 스타일 — Sweet Kitsch × Gothic Punk · 아날로그 다이어리 데코 > Category: Custom · Surface: web",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
